@@ -1,5 +1,9 @@
 # Overload
 
+**[Try it live →](https://aamir1197.github.io/overload/)**
+
+![Overload: the barbell loads plates as you focus](docs/screenshot.png)
+
 Progressive overload for your focus. Overload is a gamified deep-work timer: every day you hit your focus target (a "lift"), tomorrow's target gets 1% heavier.
 
 Start at 25 minutes a day. Hit it daily and the bar grows 1% per lift, reaching about 4 hours a day after roughly 230 lifts. Miss a day and the target holds.
